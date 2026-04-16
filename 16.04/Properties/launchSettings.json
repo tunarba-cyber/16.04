@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "16.04": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
